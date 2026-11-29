@@ -7,6 +7,7 @@ The page loads nothing from the web and runs no scripts. It ends with a short,
 labelled note from the makers of the skill.
 """
 import argparse
+import base64
 import html
 import os
 import re
@@ -14,6 +15,8 @@ import re
 LTR = re.compile(r"(\b\d{4}-\d{2}-\d{2}\b|https?://[^\s<|)]+|(?<![\w/<])/[A-Za-z0-9][\w\-./]*)")
 RTL_LANGS = {"he", "ar", "fa", "ur"}
 BOOK = "https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=site-checker&utm_content=report"
+SITE = "https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=site-checker&utm_content=report-site"
+SCOUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "scout.png")
 ABOUT = {
     "en": {
         "label": "From the makers of this skill",
@@ -67,6 +70,10 @@ aside h2{margin:4px 0 8px;border:0;padding:0}
 aside a.button{display:inline-block;margin:6px 0;background:var(--lavender);color:var(--ink);border:2px solid var(--ink);
 border-radius:999px;box-shadow:3px 3px 0 var(--ink);padding:10px 22px;font-weight:700;text-decoration:none}
 aside p.again{margin-bottom:0;font-size:.9rem}
+aside a.site{display:inline-block;margin:0 14px;font-weight:700}
+header .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between}
+img.scout{width:130px;height:auto;flex:none}
+@media(max-width:520px){img.scout{width:84px}}
 @media print{header,aside,th,ol>li::before,aside a.button{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 ol>li,tr,aside{break-inside:avoid}.scroll{overflow:visible}}"""
 
@@ -138,6 +145,16 @@ def convert(markdown):
     return "\n".join(out)
 
 
+def butterfly():
+    """The mascot, embedded so the page loads nothing from the web."""
+    try:
+        with open(SCOUT, "rb") as f:
+            data = base64.b64encode(f.read()).decode()
+    except OSError:
+        return ""
+    return f'<img class="scout" alt="Scout, the ScouTrail butterfly" src="data:image/png;base64,{data}">'
+
+
 def page(markdown, lang):
     lang = lang.lower().split("-")[0]
     direction = "rtl" if lang in RTL_LANGS else "ltr"
@@ -152,11 +169,12 @@ def page(markdown, lang):
     return (f'<!doctype html>\n<html lang="{html.escape(lang)}" dir="{direction}">\n<head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f"<title>{html.escape(title)}</title><style>{STYLE}</style></head>\n<body>\n"
-            f'<header><div class="wrap"><p{own}>{html.escape(words["kicker"])}</p><h1>{inline(title)}</h1></div></header>\n'
+            f'<header><div class="wrap"><div><p{own}>{html.escape(words["kicker"])}</p><h1>{inline(title)}</h1></div>{butterfly()}</div></header>\n'
             f'<main class="wrap">\n{convert(chr(10).join(lines))}\n'
             f'<aside{own}><small>{html.escape(words["label"])}</small><h2>{html.escape(words["title"])}</h2>'
             f'<p>{inline(words["text"])}</p>'
             f'<a class="button" href="{html.escape(BOOK)}">{html.escape(words["button"])}</a>'
+            f'<a class="site" dir="ltr" href="{html.escape(SITE)}">scoutrail.app</a>'
             f'<p class="again">{html.escape(words["again"])}</p></aside>\n</main>\n</body></html>\n')
 
 

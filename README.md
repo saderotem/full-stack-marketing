@@ -83,4 +83,4 @@ These checks help you find problems. They do not promise rankings, traffic or me
 
 ## Licence
 
-[MIT](LICENSE)
+[MIT](LICENSE). The ScouTrail name and the Scout butterfly artwork are ScouTrail's brand and are not covered by this licence.

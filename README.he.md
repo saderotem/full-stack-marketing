@@ -87,6 +87,6 @@
 
 ## רישיון
 
-[MIT](LICENSE)
+[MIT](LICENSE). השם ScouTrail ואיור הפרפר Scout הם המותג של ScouTrail, ואינם כלולים ברישיון.
 
 </div>
