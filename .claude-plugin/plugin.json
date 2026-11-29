@@ -1,0 +1,10 @@
+{
+  "name": "scoutrail-skills",
+  "description": "Free SEO and GEO skills: check your website and see what to fix first.",
+  "version": "0.1.0",
+  "author": { "name": "Rotem Sade, ScouTrail", "url": "https://scoutrail.app" },
+  "homepage": "https://scoutrail.app",
+  "repository": "https://github.com/saderotem/scoutrail-skills",
+  "license": "MIT",
+  "keywords": ["seo", "geo", "ai-visibility", "site-audit", "keywords"]
+}

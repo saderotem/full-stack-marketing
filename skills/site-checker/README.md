@@ -42,4 +42,4 @@ python3 scripts/check_site.py https://example.com
 
 ## Want us to do it for you?
 
-[ScouTrail can do these fixes for you.](<LANDING_PAGE_URL>?utm_source=github&utm_medium=skill&utm_campaign=site-checker)
+[ScouTrail can do these fixes for you. Book a 15-minute call.](https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=site-checker)

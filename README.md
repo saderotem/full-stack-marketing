@@ -1,6 +1,6 @@
 # ScouTrail free SEO and GEO skills
 
-Free skills for AI agents that help you check how your website does in search engines and AI answers (SEO and GEO). Made by [ScouTrail](https://scoutrail.app).
+Free skills for AI agents that help you check how your website does in search engines and AI answers (SEO and GEO). Made by Rotem Sade at [ScouTrail](https://scoutrail.app).
 
 | # | Skill | What you get | Status |
 |---|---|---|---|
@@ -22,17 +22,19 @@ Your AI provider processes what you give it under its own terms.
 
 ## Install
 
-Copy a skill folder into your agent's skills folder. In Claude Code:
+In Claude Code, run these one at a time:
 
-```bash
-git clone <REPO_URL>
+```
+/plugin marketplace add saderotem/scoutrail-skills
 ```
 
-```bash
-mkdir -p ~/.claude/skills && cp -r scoutrail-skills/skills/site-checker ~/.claude/skills/
+```
+/plugin install scoutrail-skills@scoutrail-skills
 ```
 
 Then ask your agent: `Check my site https://example.com`
+
+**Other agents:** copy a skill folder from `skills/` into your agent's skills folder.
 
 ## No promises
 
@@ -40,8 +42,8 @@ These checks help you find problems. They do not promise rankings, traffic or me
 
 ## Want us to do it for you?
 
-[ScouTrail can do these fixes for you.](<LANDING_PAGE_URL>?utm_source=github&utm_medium=skill&utm_campaign=repo-readme)
+[ScouTrail can do these fixes for you. Book a 15-minute call.](https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=repo-readme)
 
 ## Licence
 
-Not chosen yet.
+[MIT](LICENSE)

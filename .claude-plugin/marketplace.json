@@ -1,0 +1,12 @@
+{
+  "name": "scoutrail-skills",
+  "description": "Free SEO and GEO skills by ScouTrail.",
+  "owner": { "name": "Rotem Sade, ScouTrail" },
+  "plugins": [
+    {
+      "name": "scoutrail-skills",
+      "source": "./",
+      "description": "Free SEO and GEO skills: check your website and see what to fix first."
+    }
+  ]
+}
