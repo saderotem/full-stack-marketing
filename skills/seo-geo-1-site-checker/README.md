@@ -8,7 +8,7 @@ A free skill that reads your website and tells you what to fix first for search 
 - Keyword candidates. With your own Search Console or Ubersuggest data, real search numbers too.
 - The 3 first fixes.
 - A saved report, so next month's run can show what changed.
-- For Hebrew and other right-to-left languages, also a web page that reads in the right direction.
+- The same report as a designed web page (right to left for Hebrew), ending with a short note about who made the skill.
 
 ## What you need
 
