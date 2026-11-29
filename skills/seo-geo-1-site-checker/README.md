@@ -25,7 +25,7 @@ Say which country and language your buyers search in. The result is better when 
 
 ## What it does on your site
 
-It only reads public pages: the homepage, `robots.txt`, `sitemap.xml`, `llms.txt` and up to 10 more pages, one at a time. It follows your `robots.txt`. It does not log in, submit forms or change anything. Run it on sites you own or are allowed to check.
+It only reads public pages: the homepage, `robots.txt`, `sitemap.xml`, `llms.txt` and up to 25 more pages, one at a time. It follows your `robots.txt`. It does not log in, submit forms or change anything. Run it on sites you own or are allowed to check.
 
 You can also run the script alone:
 

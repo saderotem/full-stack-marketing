@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read-only SEO/GEO sample check of one website. Standard library only.
 
-Usage: python3 check_site.py https://example.com [--max-pages 10] [--out report.json]
+Usage: python3 check_site.py https://example.com [--max-pages 25] [--out report.json]
 Sends requests only to the checked site. Prints JSON.
 """
 import argparse
@@ -21,7 +21,7 @@ from datetime import date
 from html.parser import HTMLParser
 from urllib.parse import urldefrag, urljoin, urlsplit
 
-UA = "site-checker/0.1 (read-only site check)"
+UA = "site-checker/0.1.1 (read-only site check)"
 MAX_BYTES = 2_000_000
 DELAY = 0.5
 SEARCH_BOTS = ["Googlebot", "Bingbot", "OAI-SearchBot", "ChatGPT-User",
@@ -360,7 +360,7 @@ def run(start, max_pages):
 def main():
     ap = argparse.ArgumentParser(description="Read-only SEO/GEO sample check of one website.")
     ap.add_argument("url")
-    ap.add_argument("--max-pages", type=int, default=10, help="pages beyond the homepage (max 50)")
+    ap.add_argument("--max-pages", type=int, default=25, help="pages beyond the homepage (max 50)")
     ap.add_argument("--out", help="also save the JSON to this file")
     args = ap.parse_args()
     report = run(args.url, max(0, min(args.max_pages, 50)))
