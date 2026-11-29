@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-# Full stack marketing: סקילים חינמיים מבית ScouTrail
+# ‏Full stack marketing: סקילים חינמיים מבית ScouTrail
 
 [English](README.md)
 
@@ -8,7 +8,7 @@
 
 | # | סקיל | מה מקבלים | מצב |
 |---|---|---|---|
-| 1 | [SEO ו-GEO, חלק 1: בודק אתר](skills/seo-geo-1-site-checker/) | בעיות באתר, רעיונות למילות חיפוש ו-3 התיקונים הראשונים | טיוטה |
+| 1 | ‏[SEO ו-GEO, חלק 1: בודק אתר](skills/seo-geo-1-site-checker/) | בעיות באתר, רעיונות למילות חיפוש ו-3 התיקונים הראשונים | טיוטה |
 | 2 | בדיקת נוכחות | מי מופיע כשקונים שואלים מנועי חיפוש ו-AI | בתכנון |
 | 3 | מחקר מתחרים | מה המתחרים מכסים ואתם לא | בתכנון |
 | 4 | טיוטות תוכן | טיוטות לעמודים, באישור שלכם לפני שימוש | בתכנון |
@@ -83,7 +83,7 @@
 
 ## רוצים שנעשה את זה בשבילכם?
 
-[ScouTrail יכולים לעשות את התיקונים. קבעו שיחה של 15 דקות.](https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=repo-readme-he)
+‏[ScouTrail יכולים לעשות את התיקונים. קבעו שיחה של 15 דקות.](https://scoutrail.app/?utm_source=github&utm_medium=skill&utm_campaign=repo-readme-he)
 
 ## רישיון
 

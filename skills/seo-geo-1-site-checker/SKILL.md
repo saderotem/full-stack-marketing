@@ -4,7 +4,7 @@ description: Checks a website for SEO and GEO (AI answer engine) problems and re
 license: MIT
 metadata:
   author: Rotem Sade, ScouTrail
-  version: "0.1.1"
+  version: "0.1.2"
 ---
 
 # SEO & GEO, part 1: Site checker
@@ -111,6 +111,14 @@ Fixed · still open · new. On a first run: "First run, nothing to compare."
 ## Not checked
 What was skipped and why.
 ```
+
+**Right-to-left languages (Hebrew, Arabic and others).** Terminals and many chat windows show this text in the wrong order. After saving the `.md`, also make a readable page:
+
+```
+python3 <this skill's folder>/scripts/rtl_html.py site-check-reports/<domain>/YYYY-MM-DD.md --lang he
+```
+
+Tell the user to open the `.html` file in a browser. In the chat, show only a short summary and the file's path, not the full report.
 
 ## 8. After the report
 
