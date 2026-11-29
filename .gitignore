@@ -1,0 +1,18 @@
+# Reports and exports can hold private site data. Never commit them.
+site-check-reports/
+*.csv
+*.xlsx
+*.zip
+
+# Secrets
+.env
+.env.*
+*.pem
+*credentials*.json
+client_secret*.json
+token*.json
+
+# Local clutter
+.DS_Store
+__pycache__/
+*.pyc
