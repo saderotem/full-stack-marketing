@@ -55,6 +55,16 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
 OPENER = urllib.request.build_opener(SafeRedirect)
 
 
+def decode(raw, charset):
+    if not charset:
+        found = re.search(rb"<meta[^>]+charset=[\"']?([\w-]+)", raw[:4096], re.I)
+        charset = found.group(1).decode() if found else "utf-8"
+    try:
+        return raw.decode(charset, "replace")
+    except LookupError:
+        return raw.decode("utf-8", "replace")
+
+
 def fetch(url):
     out = {"url": url, "status": None, "final_url": url, "type": "", "headers": {}, "body": "", "error": None}
     try:
@@ -67,7 +77,7 @@ def fetch(url):
             out.update(status=res.status, final_url=res.geturl(),
                        type=res.headers.get_content_type(),
                        headers={k.lower(): v for k, v in res.headers.items()},
-                       body=raw.decode(res.headers.get_content_charset() or "utf-8", "replace"))
+                       body=decode(raw, res.headers.get_content_charset()))
     except urllib.error.HTTPError as e:
         out.update(status=e.code, error=f"HTTP {e.code}")
     except Exception as e:  # report every failure instead of stopping

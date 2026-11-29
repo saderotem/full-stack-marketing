@@ -1,4 +1,6 @@
-# ScouTrail free SEO and GEO skills
+# Full stack marketing: free skills by ScouTrail
+
+[עברית](README.he.md)
 
 Free skills for AI agents that help you check how your website does in search engines and AI answers (SEO and GEO). Made by Rotem Sade at [ScouTrail](https://scoutrail.app).
 
@@ -56,16 +58,20 @@ Your AI provider processes what you give it under its own terms.
 In Claude Code, run these one at a time:
 
 ```
-/plugin marketplace add saderotem/scoutrail-skills
+/plugin marketplace add saderotem/full-stack-marketing
 ```
 
 ```
-/plugin install scoutrail-skills@scoutrail-skills
+/plugin install full-stack-marketing@full-stack-marketing
 ```
 
 Then ask your agent: `Check my site https://example.com`
 
 **Other agents:** copy a skill folder from `skills/` into your agent's skills folder.
+
+## Something did not work?
+
+[Open an issue](https://github.com/saderotem/full-stack-marketing/issues) and say what you asked and what happened. Issues are public, so leave out private data.
 
 ## No promises
 
