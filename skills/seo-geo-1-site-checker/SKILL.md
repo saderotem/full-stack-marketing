@@ -1,5 +1,5 @@
 ---
-name: site-checker
+name: seo-geo-1-site-checker
 description: Checks a website for SEO and GEO (AI answer engine) problems and returns the issues, keyword candidates and the 3 fixes to do first, then compares with the previous run. Works with no paid tool; optionally uses the user's own Google Search Console and Ubersuggest data. Use when the user asks to check, audit or review their site for SEO, GEO, AI visibility basics, keywords, or "what should I fix first", also in Hebrew ("בדיקת אתר", "קידום אורגני", "מה לתקן קודם"). Read only.
 license: MIT
 metadata:
@@ -7,7 +7,7 @@ metadata:
   version: "0.1"
 ---
 
-# Site checker
+# SEO & GEO, part 1: Site checker
 
 One job: read one website and say what to fix first.
 

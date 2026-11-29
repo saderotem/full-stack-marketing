@@ -6,7 +6,7 @@ Free skills for AI agents that help you check how your website does in search en
 
 | # | Skill | What you get | Status |
 |---|---|---|---|
-| 1 | [Site checker](skills/site-checker/) | Issues on your site, keyword candidates and the 3 first fixes | Draft |
+| 1 | [SEO & GEO, part 1: Site checker](skills/seo-geo-1-site-checker/) | Issues on your site, keyword candidates and the 3 first fixes | Draft |
 | 2 | Presence check | Who shows up when buyers ask search and AI engines | Planned |
 | 3 | Competitor research | What your competitors cover that you do not | Planned |
 | 4 | Content drafts | Page drafts that you approve before anything is used | Planned |

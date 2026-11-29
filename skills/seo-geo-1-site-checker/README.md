@@ -1,4 +1,4 @@
-# Site checker
+# SEO & GEO, part 1: Site checker
 
 A free skill that reads your website and tells you what to fix first for search engines and AI answer engines.
 
